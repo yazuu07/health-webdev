@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        main p {
+            text-align: justify;
+            margin-bottom: 1rem;
+        }
+
+        ul {
+            list-style-type: dotted;
+            margin-left: 20px;
+        }
+
+        ul li {
+            margin-bottom: 0.75rem;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        .go-back-btn {
+            position: fixed;
+            top: 16px;
+            left: 16px;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+    </style>
+</head>
+
+<body class="bg-gray-100">
+    <!-- Navigation -->
+    <div class="min-h-full">
+        <nav class="bg-orange-200 shadow-md fixed top-0 w-full z-50">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="flex h-16 items-center justify-between">
+                    <div class="flex items-center">
+                        <img class="h-10" src="https://static.vecteezy.com/system/resources/thumbnails/014/440/778/small/mood-disorder-bipolar-emotion-change-metal-problem-tiny-person-concept-confusing-inner-feelings-leading-to-stress-anxiety-and-life-crisis-suffering-of-positive-and-negative-state-contrasts-png.png"
+                            alt="Your Company">
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <a href="health.html" class="rounded-md bg-gray-700 text-white px-4 py-2 text-sm font-medium hover:bg-gray-800">Health Topics</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Go Back Button -->
+    <a href="health.html" class="go-back-btn bg-gray-700">Go Back</a>
+
+    <!-- Content Section -->
+    <header class="bg-white shadow z-40 relative pt-16"> <!-- Add pt-16 -->
+        <div class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+            <h1 class="text-3xl lg:text-5xl font-bold tracking-tight text-gray-900">Eating Disorder</h1>
+        </div>
+    </header>
+
+    <!-- Main content -->
+    <main>
+        <p class="text-2xl">
+            Eating disorders are serious and complex mental health conditions characterized by unhealthy eating habits, obsession with food, body weight, and shape, and distorted attitudes toward eating. Common types of eating disorders include anorexia nervosa, bulimia nervosa, and binge-eating disorder. Individuals with anorexia may severely restrict food intake, often leading to unhealthy weight loss, while those with bulimia alternate between extreme overeating (bingeing) and compensatory behaviors like vomiting or excessive exercise. Binge-eating disorder involves recurring episodes of consuming large amounts of food while feeling a lack of control. Eating disorders are influenced by a combination of genetic, environmental, and psychological factors, and they can lead to severe physical and emotional complications. Treatment usually involves a combination of psychotherapy, nutritional counseling, and medical monitoring.
+        </p>
+    </main>
+</body>
+
+</html>

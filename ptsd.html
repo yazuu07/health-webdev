@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        main p {
+            text-align: justify;
+            margin-bottom: 1rem;
+        }
+
+        ul {
+            list-style-type: dotted;
+            margin-left: 20px;
+        }
+
+        ul li {
+            margin-bottom: 0.75rem;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        .go-back-btn {
+            position: fixed;
+            top: 16px;
+            left: 16px;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-100">
+    <!-- Navigation -->
+    <div class="min-h-full">
+        <nav class="bg-orange-200 shadow-md fixed top-0 w-full z-50">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="flex h-16 items-center justify-between">
+                    <div class="flex items-center">
+                        <img class="h-10" src="https://static.vecteezy.com/system/resources/thumbnails/014/440/778/small/mood-disorder-bipolar-emotion-change-metal-problem-tiny-person-concept-confusing-inner-feelings-leading-to-stress-anxiety-and-life-crisis-suffering-of-positive-and-negative-state-contrasts-png.png"
+                            alt="Your Company">
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <a href="health.html" class="rounded-md bg-gray-700 text-white px-4 py-2 text-sm font-medium hover:bg-gray-800">Health Topics</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Go Back Button -->
+    <a href="health.html" class="go-back-btn bg-gray-700">Go Back</a>
+
+    <!-- Content Section -->
+    <header class="bg-white shadow z-40 relative pt-16"> <!-- Add pt-16 -->
+        <div class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+            <h1 class="text-3xl lg:text-5xl font-bold tracking-tight text-gray-900">PTSD</h1>
+        </div>
+    </header>
+
+    <!-- Main content -->
+    <main>
+        <p class="text-2xl">
+            Post-Traumatic Stress Disorder (PTSD) is a mental health condition that can develop after a person experiences or witnesses a traumatic event, such as combat, abuse, natural disasters, or accidents. People with PTSD may relive the traumatic event through flashbacks, nightmares, or intrusive memories. Common symptoms include heightened anxiety, difficulty sleeping, emotional numbness, and avoidance of reminders of the traumatic event. PTSD can have a profound impact on daily life, affecting relationships, work, and overall well-being. Seeking professional support and therapy, such as Cognitive Behavioral Therapy (CBT) or EMDR (Eye Movement Desensitization and Reprocessing), can help individuals cope and recover.
+        </p>
+    </main>
+</body>
+
+</html>

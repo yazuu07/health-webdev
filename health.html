@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+       <script>
+        // Mobile menu toggle function
+        function toggleMenu() {
+            const menu = document.getElementById("mobile-menu");
+            menu.classList.toggle("hidden");
+        }
+    </script>
+</head>
+
+<body class="bg-gray-100">
+    <!-- Navigation -->
+    <div class="min-h-full">
+        <nav class="bg-orange-200 shadow-md">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="flex h-16 items-center justify-between">
+                    <div class="flex items-center">
+                        <div class="shrink-0">
+                            <img class="size-8" src="https://static.vecteezy.com/system/resources/thumbnails/014/440/778/small/mood-disorder-bipolar-emotion-change-metal-problem-tiny-person-concept-confusing-inner-feelings-leading-to-stress-anxiety-and-life-crisis-suffering-of-positive-and-negative-state-contrasts-png.png" alt="Your Company">
+                        </div>
+                        <div class="hidden md:block">
+                            <div class="ml-10 flex items-baseline space-x-4">
+                                <a href="index.html" class="rounded-md px-3 py-2 text-sm font-medium text-black-300 hover:bg-gray-700 hover:text-white">Home</a>
+                                <a href="about.html" class="rounded-md px-3 py-2 text-sm font-medium text-black-300 hover:bg-gray-700 hover:text-white">About Us</a>
+                                <a href="health.html" class="rounded-md bg-gray-900 px-3 py-2 text-sm font-medium text-white" aria-current="page">Health Topics</a>
+                                <a href="res.html" class="rounded-md px-3 py-2 text-sm font-medium text-black-300 hover:bg-gray-700 hover:text-white">Resources</a>
+                                <a href="contact.html" class="rounded-md px-3 py-2 text-sm font-medium text-black-300 hover:bg-gray-700 hover:text-white">Contact Us</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="-mr-2 flex md:hidden">
+                        <!-- Mobile menu button -->
+                        <button onclick="toggleMenu()" type="button" class="relative inline-flex items-center justify-center rounded-md bg-gray-800 p-2 text-gray-400 hover:bg-gray-700 hover:text-white focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-gray-800" aria-controls="mobile-menu" aria-expanded="false">
+                            <span class="sr-only">Open main menu</span>
+                            <svg class="block size-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                            </svg>
+                            <svg class="hidden size-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Mobile menu (hidden by default) -->
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="space-y-1 px-2 pt-2 pb-3 sm:px-3">
+                <a href="index.html" class="block rounded-md px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-700 hover:text-white">Home</a>
+                <a href="about.html" class="block rounded-md px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-700 hover:text-white">About Us</a>
+                <a href="health.html" class="block rounded-md bg-gray-900 px-3 py-2 text-sm font-medium text-white" aria-current="page">Health Topics</a>
+                <a href="res.html" class="block rounded-md px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-700 hover:text-white">Resources</a>
+                <a href="contact.html" class="block rounded-md px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-700 hover:text-white">Contact Us</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Section -->
+    <header class="bg-white shadow z-20 relative">
+        <div class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+            <h1 class="text-3xl lg:text-5xl font-bold tracking-tight text-gray-900 text-center">Mental Health Topics</h1>
+        </div>
+    </header>
+
+
+    <!-- Main content -->
+    <main>
+        <div class="bg-white py-12 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-7xl mx-auto grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8">
+                <!-- Box 1: Depression -->
+                <div class="relative h-64 bg-gray-200 rounded-lg overflow-hidden shadow-md group">
+                    <img src="https://clearbehavioralhealth.com/wp-content/uploads/2024/09/depression-symptoms.jpg" alt="Depression" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center text-white font-semibold text-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                        <a href="dep.html" class="block group-hover:text-white-500">Depression</a>
+                    </div>
+                </div>
+
+                <!-- Box 2: Anxiety -->
+                <div class="relative h-64 bg-gray-200 rounded-lg overflow-hidden shadow-md group">
+                    <img src="https://www.yourcounselling.ca/wp-content/uploads/2020/08/sept-10-thegem-blog-default.jpeg" alt="Anxiety" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center text-white font-semibold text-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                        <a href="anx.html" class="block group-hover:text-white-500">Anxiety</a>
+                    </div>
+                </div>
+
+                <!-- Box 3: PTSD -->
+                <div class="relative h-64 bg-gray-200 rounded-lg overflow-hidden shadow-md group">
+                    <img src="https://wechope.org/wp-content/uploads/2023/07/PTSD-Emotions.jpg" alt="PTSD" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center text-white font-semibold text-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                        <a href="ptsd.html" class="block group-hover:text-white-500">PTSD</a>
+                    </div>
+                </div>
+
+                <!-- Box 4: Bipolar Disorder -->
+                <div class="relative h-64 bg-gray-200 rounded-lg overflow-hidden shadow-md group">
+                    <img src="https://cdn.rehabfiles.com/sites/ukatlondonclinic/wp-content/bipolar%20disorder.svg?_t=1695214184" alt="Bipolar Disorder" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center text-white font-semibold text-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                        <a href="bi.html" class="block group-hover:text-white-500">Bipolar Disorder</a>
+                    </div>
+                </div>
+
+                <!-- Box 5: Schizophrenia -->
+                <div class="relative h-64 bg-gray-200 rounded-lg overflow-hidden shadow-md group">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHuirGPVFD3CoFNjmtwt0F80JToPpnab4OXg&s" alt="Schizophrenia" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center text-white font-semibold text-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                        <a href="schi.html" class="block group-hover:text-white-500">Schizophrenia</a>
+                    </div>
+                </div>
+
+                <!-- Box 6: Eating Disorders -->
+                <div class="relative h-64 bg-gray-200 rounded-lg overflow-hidden shadow-md group">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTubBeM5FxcJWeTfYDw5lvdRjQyG2GzrtzUug&s" alt="Eating Disorders" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center text-white font-semibold text-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                        <a href="eat.html" class="block group-hover:text-white-500">Eating Disorders</a>
+                    </div>
+                </div>
+
+                <!-- Box 7: Substance Abuse -->
+                <div class="relative h-64 bg-gray-200 rounded-lg overflow-hidden shadow-md group">
+                    <img src="https://media.istockphoto.com/id/2031864958/vector/drug-addiction-concept-depressed-woman-with-medicine-pills-medical-health-care-and.jpg?s=612x612&w=0&k=20&c=Ylulw49hklT_o-AtlBaurg9BFLfBHJs8-hxMBCcwETw=" alt="Substance Abuse" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center text-white font-semibold text-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                        <a href="sub.html" class="block group-hover:text-white-500">Substance Abuse</a>
+                    </div>
+                </div>
+
+                <!-- Box 8: Obsessive-Compulsive Disorder -->
+                <div class="relative h-64 bg-gray-200 rounded-lg overflow-hidden shadow-md group">
+                    <img src="https://www.wellbeinghelp.com/wp-content/uploads/2023/10/ocd-india.png" alt="OCD" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center text-white font-semibold text-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                        <a href="ocd.html" class="block group-hover:text-white-500">OCD</a>
+                    </div>
+                </div>
+
+                <!-- Box 9: Autism Spectrum Disorder -->
+                <div class="relative h-64 bg-gray-200 rounded-lg overflow-hidden shadow-md group">
+                    <img src="https://img.freepik.com/premium-vector/autism-early-signs-autism-syndrome-children-vector-emblem-children-autism-spectrum-disorder-asd-icon-signs-symptoms-autism-child_538191-931.jpg" alt="Autism Spectrum Disorder" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center text-white font-semibold text-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                        <a href="aut.html" class="block group-hover:text-white-500">Autism Spectrum Disorder</a>
+                    </div>
+                </div>
+
+                <!-- Box 10: Stress -->
+                <div class="relative h-64 bg-gray-200 rounded-lg overflow-hidden shadow-md group">
+                    <img src="https://static.vecteezy.com/system/resources/thumbnails/020/922/679/small_2x/4k-burden-of-stress-animation-anxiety-from-adversity-and-overwork-trying-to-exhaust-the-entrepreneur-carry-a-heavy-messy-line-down-his-back-free-video.jpg" alt="Stress" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center text-white font-semibold text-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                        <a href="stress.html" class="block group-hover:text-white-500">Stress</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

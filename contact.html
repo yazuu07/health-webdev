@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50">
+
+    <div class="min-h-full">
+        <!-- Navigation -->
+        <nav class="bg-orange-200 shadow-md">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="flex h-16 items-center justify-between">
+                    <div class="flex items-center">
+                        <div class="shrink-0">
+                            <img class="h-8 w-8" src="https://static.vecteezy.com/system/resources/thumbnails/014/440/778/small/mood-disorder-bipolar-emotion-change-metal-problem-tiny-person-concept-confusing-inner-feelings-leading-to-stress-anxiety-and-life-crisis-suffering-of-positive-and-negative-state-contrasts-png.png" alt="Your Company">
+                        </div>
+                        <div class="hidden md:flex space-x-6"> <!-- Flex for horizontal layout -->
+                            <a href="index.html" class="rounded-md px-3 py-2 text-sm font-medium text-black-300 hover:bg-gray-700 hover:text-white">Home</a>
+                            <a href="about.html" class="rounded-md px-3 py-2 text-sm font-medium text-black-300 hover:bg-gray-700 hover:text-white">About Us</a>
+                            <a href="health.html" class="rounded-md px-3 py-2 text-sm font-medium text-black-300 hover:bg-gray-700 hover:text-white">Health Topics</a>
+                            <a href="res.html" class="rounded-md px-3 py-2 text-sm font-medium text-black-300 hover:bg-gray-700 hover:text-white">Resources</a>
+                            <a href="contact.html" class="rounded-md bg-gray-900 px-3 py-2 text-sm font-medium text-white" aria-current="page">Contact Us</a>
+                        </div>
+                    </div>
+
+                    <div class="-mr-2 flex md:hidden">
+                        <!-- Mobile menu button -->
+                        <button onclick="toggleMenu()" type="button" class="relative inline-flex items-center justify-center rounded-md bg-gray-800 p-2 text-gray-400 hover:bg-gray-700 hover:text-white focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-gray-800" aria-controls="mobile-menu" aria-expanded="false">
+                            <span class="sr-only">Open main menu</span>
+                            <!-- Icon for the open menu -->
+                            <svg class="block h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                            </svg>
+                            <!-- Icon for the close menu (shown when the menu is open) -->
+                            <svg class="hidden h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html" class="block rounded-md px-3 py-2 text-sm font-medium text-black-300 hover:bg-gray-700 hover:text-white">Home</a>
+                <a href="about.html" class="block rounded-md px-3 py-2 text-sm font-medium text-black-300 hover:bg-gray-700 hover:text-white">About Us</a>
+                <a href="health.html" class="block rounded-md px-3 py-2 text-sm font-medium text-black-300 hover:bg-gray-700 hover:text-white">Health Topics</a>
+                <a href="res.html" class="block rounded-md px-3 py-2 text-sm font-medium text-black-300 hover:bg-gray-700 hover:text-white">Resources</a>
+                <a href="contact.html" class="block rounded-md bg-gray-900 px-3 py-2 text-sm font-medium text-white">Contact Us</a>
+            </div>
+        </div>
+        
+    </div>
+
+    <!-- Contact Section -->
+    <div class="bg-white py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto text-center">
+            <h2 class="text-3xl font-medium text-gray-900 mb-8">Contact Us</h2>
+            <p class="text-lg text-gray-600 mb-8">We'd love to hear from you. Fill out the form below or reach out to us directly.</p>
+
+            <!-- Contact Form -->
+            <form action="/submit" method="POST" class="space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="name" class="block text-lg font-medium text-gray-900">Your Name</label>
+                        <input type="text" id="name" name="name" required class="mt-2 w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500" placeholder="Enter your name">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-lg font-medium text-gray-900">Your Email</label>
+                        <input type="email" id="email" name="email" required class="mt-2 w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500" placeholder="Enter your email">
+                    </div>
+                </div>
+
+                <div>
+                    <label for="message" class="block text-lg font-medium text-gray-900">Your Message</label>
+                    <textarea id="message" name="message" rows="6" required class="mt-2 w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500" placeholder="Enter your message"></textarea>
+                </div>
+
+                <div>
+                    <button type="submit" class="w-full px-6 py-3 bg-orange-200 text-white text-lg font-bold rounded-lg hover:bg-gray-900 transition duration-300">
+                        Send Message
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+</div>
+<!-- Shop Contact Information -->
+<section class="bg-white py-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-md mx-auto text-center">
+        <h2 class="text-2xl font-bold text-gray-900">Contact Our Foundation</h2>
+        <p class="mt-4 text-lg text-gray-600">Feel free to reach out to us for any inquiries!</p>
+        
+        <!-- Shop Email -->
+        <div class="mt-6">
+            <h3 class="text-lg font-medium text-gray-900">Email</h3>
+            <p class="text-gray-600"><a href="mailto:shop@example.com" class="hover:text-gray-800">socialawareness@gmail.com</a></p>
+        </div>
+
+        <!-- Shop Phone Number -->
+        <div class="mt-6">
+            <h3 class="text-lg font-medium text-gray-900">Phone Number</h3>
+            <p class="text-gray-600"><a href="tel:+1234567890" class="hover:text-gray-800">+63 (912) 254-1283</a></p>
+        </div>
+
+        <!-- Shop Location -->
+        <div class="mt-6">
+            <h3 class="text-lg font-medium text-gray-900">Location</h3>
+            <p class="text-gray-600">123 Shop St, Suite 456, Cityville, State 7890</p>
+        </div>
+    </div>
+</section>
+
+<!-- Add this script to handle the menu toggle functionality -->
+<script>
+    function toggleMenu() {
+        const menu = document.getElementById("mobile-menu");
+        const iconOpen = document.querySelector("button svg:first-child");
+        const iconClose = document.querySelector("button svg:nth-child(2)");
+
+        // Toggle menu visibility
+        menu.classList.toggle("hidden");
+
+        // Switch between open and close icons
+        iconOpen.classList.toggle("hidden");
+        iconClose.classList.toggle("hidden");
+    }
+</script>
+
+</body>
+</html>

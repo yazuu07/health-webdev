@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        // Tailwind CSS mobile menu toggle script
+        function toggleMenu() {
+            const menu = document.getElementById("mobile-menu");
+            menu.classList.toggle("hidden");
+        }
+    </script>
+</head>
+
+<body class="bg-gray-50">
+
+    <div class="min-h-full">
+        <nav class="bg-orange-200 shadow-md">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="flex h-16 items-center justify-between">
+                    <div class="flex items-center">
+                        <div class="shrink-0">
+                            <img class="h-8 w-8" src="https://static.vecteezy.com/system/resources/thumbnails/014/440/778/small/mood-disorder-bipolar-emotion-change-metal-problem-tiny-person-concept-confusing-inner-feelings-leading-to-stress-anxiety-and-life-crisis-suffering-of-positive-and-negative-state-contrasts-png.png" alt="Your Company">
+                        </div>
+                        <div class="hidden md:flex space-x-6"> <!-- Flex for horizontal layout -->
+                            <a href="index.html" class="rounded-md bg-gray-900 px-3 py-2 text-sm font-medium text-white" aria-current="page">Home</a>
+                            <a href="about.html" class="rounded-md px-3 py-2 text-sm font-medium text-black-300 hover:bg-gray-700 hover:text-white">About Us</a>
+                            <a href="health.html" class="rounded-md px-3 py-2 text-sm font-medium text-black-300 hover:bg-gray-700 hover:text-white">Health Topics</a>
+                            <a href="res.html" class="rounded-md px-3 py-2 text-sm font-medium text-black-300 hover:bg-gray-700 hover:text-white">Resources</a>
+                            <a href="contact.html" class="rounded-md px-3 py-2 text-sm font-medium text-black-300 hover:bg-gray-700 hover:text-white">Contact Us</a>
+                        </div>
+                    </div>
+
+                    <div class="-mr-2 flex md:hidden">
+                        <!-- Mobile menu button -->
+                        <button onclick="toggleMenu()" type="button" class="relative inline-flex items-center justify-center rounded-md bg-gray-800 p-2 text-gray-400 hover:bg-gray-700 hover:text-white focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-gray-800" aria-controls="mobile-menu" aria-expanded="false">
+                            <span class="sr-only">Open main menu</span>
+                            <!-- Icon for the open menu -->
+                            <svg class="block h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                            </svg>
+                            <!-- Icon for the close menu (shown when the menu is open) -->
+                            <svg class="hidden h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Mobile menu, hidden by default -->
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="space-y-1 px-2 pt-2 pb-3 sm:px-3">
+                <a href="index.html" class="block rounded-md bg-gray-900 px-3 py-2 text-base font-medium text-white" aria-current="page">Home</a>
+                <a href="about.html" class="block rounded-md px-3 py-2 text-base font-medium text-black-300 hover:bg-gray-700 hover:text-white">About Us</a>
+                <a href="health.html" class="block rounded-md px-3 py-2 text-base font-medium text-black-300 hover:bg-gray-700 hover:text-white">Health Topics</a>
+                <a href="res.html" class="block rounded-md px-3 py-2 text-base font-medium text-black-300 hover:bg-gray-700 hover:text-white">Resources</a>
+                <a href="contact.html" class="block rounded-md px-3 py-2 text-base font-medium text-black-300 hover:bg-gray-700 hover:text-white">Contact Us</a>
+            </div>
+        </div>
+
+        <header class="bg-white shadow z-20 relative py-6">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900">Mental Health Awareness</h1>
+                <p class="mt-4 text-lg text-gray-600">Promoting well-being and understanding for all</p>
+            </div>
+        </header>
+    </div>
+
+    <!-- Main content -->
+    <main class="relative z-10">
+        <!-- Content Section with fixed background and overlay -->
+        <div class="min-h-screen relative z-10 bg-fixed bg-cover bg-center" style="background-image: url('https://cdn.dribbble.com/users/1280923/screenshots/3486727/mood05.gif');">
+            <div class="absolute inset-0 bg-black bg-opacity-30 z-0"></div>
+
+            <!-- Centering Content (Buttons) -->
+            <div class="absolute inset-0 flex flex-col items-center justify-center z-10 space-y-6 top-1/2 transform -translate-y-1/2">
+                <a href="about.html" class="px-6 py-3 bg-orange-200 text-white text-xl font-bold rounded-lg hover:bg-gray-900 transition duration-300">About Us</a>
+                <a href="health.html" class="px-6 py-3 bg-orange-200 text-white text-xl font-bold rounded-lg hover:bg-gray-900 transition duration-300">Health Topics</a>
+            </div>
+        </div>
+
+        <!-- Purpose Section with white background and refined layout -->
+        <div class="bg-white py-12 px-4 sm:px-6 lg:px-8">
+            <h1 class="text-center font-medium text-3xl">Our Purpose</h1>
+            <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                <!-- Purpose Item 1: Raise Awareness -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col items-center text-center p-6">
+                    <img class="h-16 w-16 object-cover rounded-full mb-4" src="https://cdn-icons-png.freepik.com/256/12196/12196034.png?semt=ais_hybrid" alt="Raise Awareness">
+                    <h3 class="text-2xl font-medium text-gray-900">Raise Awareness</h3>
+                    <p class="mt-2 text-lg text-gray-600">Highlight the importance of mental well-being, helping individuals recognize the signs and impacts of mental health challenges.</p>
+                </div>
+
+                <!-- Purpose Item 2: Provide Resources -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col items-center text-center p-6">
+                    <img class="h-16 w-16 object-cover rounded-full mb-4" src="https://cdn-icons-png.flaticon.com/512/2112/2112426.png" alt="Provide Resources">
+                    <h3 class="text-2xl font-medium text-gray-900">Provide Resources</h3>
+                    <p class="mt-2 text-lg text-gray-600">Share reliable information, tools, and support services to guide individuals seeking help for themselves or their loved ones.</p>
+                </div>
+
+                <!-- Purpose Item 3: Foster a Community -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col items-center text-center p-6">
+                    <img class="h-16 w-16 object-cover rounded-full mb-4" src="https://cdn-icons-png.freepik.com/256/15329/15329462.png?semt=ais_hybrid" alt="Foster a Community">
+                    <h3 class="text-2xl font-medium text-gray-900">Foster a Community</h3>
+                    <p class="mt-2 text-lg text-gray-600">Create a supportive environment where people feel connected, heard, and validated, promoting mental health as an essential part of overall well-being.</p>
+                </div>
+
+                <!-- Purpose Item 4: Break the Stigma -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col items-center text-center p-6">
+                    <img class="h-16 w-16 object-cover rounded-full mb-4" src="https://cdn-icons-png.freepik.com/256/4060/4060736.png?semt=ais_hybrid" alt="Break the Stigma">
+                    <h3 class="text-2xl font-medium text-gray-900">Break the Stigma</h3>
+                    <p class="mt-2 text-lg text-gray-600">Encourage open dialogue to challenge stereotypes and misconceptions about mental illness, fostering understanding and acceptance.</p>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+</body>
+
+</html>

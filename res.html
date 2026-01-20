@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        main {
+            padding: 2rem;
+        }
+
+        .resource-card {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .resource-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .resource-title {
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .resource-desc {
+            font-size: 1rem;
+            margin-top: 0.5rem;
+        }
+
+        .download-btn {
+            margin-top: 1.5rem;
+            display: inline-block;
+            padding: 0.5rem 1.25rem;
+            background-color: #0284c7;
+            color: white;
+            text-decoration: none;
+            border-radius: 0.25rem;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+      
+
+    </style>
+</head>
+
+<body class="bg-gray-100">
+    <!-- Navigation -->
+    <div class="min-h-full">
+        <nav class="bg-orange-200 shadow-md">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="flex h-16 items-center justify-between">
+                    <div class="flex items-center">
+                        <div class="shrink-0">
+                            <img class="size-8" src="https://static.vecteezy.com/system/resources/thumbnails/014/440/778/small/mood-disorder-bipolar-emotion-change-metal-problem-tiny-person-concept-confusing-inner-feelings-leading-to-stress-anxiety-and-life-crisis-suffering-of-positive-and-negative-state-contrasts-png.png" alt="Your Company">
+                        </div>
+                        <div class="hidden md:block">
+                            <div class="ml-10 flex items-baseline space-x-4">
+                                <a href="index.html" class="rounded-md px-3 py-2 text-sm font-medium text-black-300 hover:bg-gray-700 hover:text-white">Home</a>
+                                <a href="about.html" class="rounded-md px-3 py-2 text-sm font-medium text-black-300 hover:bg-gray-700 hover:text-white">About Us</a>
+                                <a href="health.html" class="rounded-md px-3 py-2 text-sm font-medium text-black-300 hover:bg-gray-700 hover:text-white">Health Topics</a>
+                                <a href="resources.html" class="rounded-md bg-gray-900 px-3 py-2 text-sm font-medium text-white" aria-current="page">Resources</a>
+                                <a href="contact.html" class="rounded-md px-3 py-2 text-sm font-medium text-black-300 hover:bg-gray-700 hover:text-white">Contact Us</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="-mr-2 flex md:hidden">
+                        <button type="button" class="relative inline-flex items-center justify-center rounded-md bg-gray-800 p-2 text-gray-400 hover:bg-gray-700 hover:text-white focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-gray-800" aria-controls="mobile-menu" aria-expanded="false" id="mobile-menu-button">
+                            <span class="absolute -inset-0.5"></span>
+                            <span class="sr-only">Open main menu</span>
+                            <svg class="block size-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                            </svg>
+                            <svg class="hidden size-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Mobile menu, toggle class 'hidden' based on menu state. -->
+        <div class="md:hidden" id="mobile-menu" style="display: none;">
+            <div class="space-y-1 px-2 pt-2 pb-3 sm:px-3">
+                <a href="index.html" class="block rounded-md px-3 py-2 text-base font-medium text-black-300 hover:bg-gray-700 hover:text-white">Home</a>
+                <a href="about.html" class="block rounded-md px-3 py-2 text-base font-medium text-black-300 hover:bg-gray-700 hover:text-white">About Us</a>
+                <a href="health.html" class="block rounded-md px-3 py-2 text-base font-medium text-black-300 hover:bg-gray-700 hover:text-white">Health Topics</a>
+                <a href="resources.html" class="block rounded-md bg-gray-900 px-3 py-2 text-base font-medium text-white" aria-current="page">Resources</a>
+                <a href="contact.html" class="block rounded-md px-3 py-2 text-base font-medium text-black-300 hover:bg-gray-700 hover:text-white">Contact Us</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-white shadow z-20 relative">
+        <div class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+            <h1 class="text-3xl lg:text-5xl font-bold tracking-tight text-gray-900 text-center">Mental Health Resources</h1>
+            <p class="mt-4 text-lg text-gray-600 text-center">This section is where the list of external sources related to mental health awareness. For better understanding, to have the knowledge to help other people in need, including yourself.</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto mt-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Resource 1 -->
+            <div class="resource-card p-6 bg-orange-200 rounded-lg shadow-lg">
+                <h2 class="resource-title">Understanding Mental Health</h2>
+                <p class="resource-desc">This document provides an in-depth explanation of what mental health is, its importance, and ways to maintain mental wellbeing.</p>
+                <a href="https://www.un.org/en/healthy-workforce/files/Understanding%20Mental%20Health.pdf" class="download-btn" target="_blank" download>Download PDF</a>
+            </div>
+
+            <!-- Resource 2 -->
+            <div class="resource-card p-6 bg-orange-200 rounded-lg shadow-lg">
+                <h2 class="resource-title">Emergency Mental Health Support</h2>
+                <p class="resource-desc">Learn about how to access emergency mental health services in times of crisis, with tips and contact numbers for helplines.</p> 
+                <a href="https://publications.iom.int/system/files/pdf/mental_health_2013.pdf" class="download-btn" target="_blank" download>Download PDF</a>
+            </div>
+            <!-- Resource 3 -->
+            <div class="resource-card p-6 bg-orange-200 rounded-lg shadow-lg">
+                <h2 class="resource-title">Self-Care Strategies</h2>
+                <p class="resource-desc">Discover helpful self-care strategies and practices that can reduce stress and improve mental health on a daily basis.</p> 
+                <a href="https://www.healingtrust.org/wp-content/uploads/2019/02/Self-Care-Planning-Guide-for-Individuals-FINAL.pdf" class="download-btn" target="_blank" download>Download PDF</a>
+            </div>
+            <!-- Resource 4 -->
+            <div class="resource-card p-6 bg-orange-200 rounded-lg shadow-lg">
+                <h2 class="resource-title">Stress Management Techniques</h2>
+                <p class="resource-desc">Explore methods for reducing stress in everyday life, such as meditation, time management, and coping mechanisms.</p>
+                <a href="https://wellbeing.ucsb.edu/sites/default/files/2024-01/Stress%20Management%20Techniques%20%281%29.pdf" class="download-btn" target="_blank" download>Download PDF</a>
+            </div>
+            <!-- Resource 5 -->
+            <div class="resource-card p-6 bg-orange-200 rounded-lg shadow-lg">
+                <h2 class="resource-title">Coping with Anxiety</h2>
+                <p class="resource-desc">This resource outlines effective techniques for managing anxiety, such as deep breathing exercises and cognitive behavioral strategies.</p>
+                <a href="https://ou.edu/content/dam/recruitment/UWC/COPING%20WITH%20ANXIETY%20%26%20PANIC.pdf" class="download-btn" target="_blank" download>Download PDF</a>
+            </div>
+            <!-- Resource 6 -->
+                <div class="resource-card p-6 bg-orange-200 rounded-lg shadow-lg">
+                <h2 class="resource-title">Overcoming Depression</h2>
+                <p class="resource-desc">Learn how to recognize the signs of depression, its symptoms, and various treatments to address it successfully.</p>
+                <a href="https://www.adrian.edu/files/assets/overcomingdepressionworkbook.pdf" class="download-btn" target="_blank" download>Download PDF</a>
+            </div>
+            <!-- Resource 7 -->
+            <div class="resource-card p-6 bg-orange-200 rounded-lg shadow-lg">
+                <h2 class="resource-title">Building Mental Resilience</h2>
+                <p class="resource-desc">A guide to building resilience and overcoming mental health challenges through personal strength and positivity.</p>
+                <a href="https://apps.extension.umn.edu/family/courses/staying-resilient-in-times-of-change-online/story_content/external_files/Understanding%20and%20Building%20Resilience%20FINAL.pdf" class="download-btn" target="_blank" download>Download PDF</a>
+            </div>
+            <!-- Resource 8 -->
+            <div class="resource-card p-6 bg-orange-200 rounded-lg shadow-lg">
+                <h2 class="resource-title">Mindfulness Practices</h2>
+                <p class="resource-desc">Explore the benefits of mindfulness in enhancing mental health, reducing stress, and staying present.</p>
+                <a href="https://www.meditationtools.com/Mindfulness%20Exercises%20for%20Mental%20Health.pdf" class="download-btn" target="_blank" download>Download PDF</a>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const menuButton = document.getElementById("mobile-menu-button");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        menuButton.addEventListener("click", function () {
+            if (mobileMenu.style.display === "none" || mobileMenu.style.display === "") {
+                mobileMenu.style.display = "block";
+            } else {
+                mobileMenu.style.display = "none";
+            }
+        });
+    </script>
+</body>
+
+</html>
